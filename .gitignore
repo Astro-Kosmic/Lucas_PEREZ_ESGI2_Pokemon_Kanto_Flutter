@@ -1,0 +1,97 @@
+##############################
+# Flutter / Dart ignores
+##############################
+
+# Dart tool cache
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+
+# Build outputs (all platforms)
+build/
+**/build/
+**/ios/Flutter/.last_build_id
+
+# Generated docs
+doc/api/
+
+##############################
+# Platform-specific ignores
+##############################
+
+# Android
+**/android/app/debug
+**/android/app/profile
+**/android/app/release
+**/android/local.properties
+
+# iOS
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+
+# macOS
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Windows
+**/windows/flutter/generated_plugin_registrant.cc
+**/windows/flutter/generated_plugin_registrant.h
+
+# Linux
+**/linux/flutter/generated_plugin_registrant.cc
+**/linux/flutter/generated_plugin_registrant.h
+**/linux/flutter/ephemeral/
+
+# Web
+**/web/.dart_tool/
+**/web/.flutter-plugins
+
+##############################
+# Development tools
+##############################
+
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VSCode (you WANT to keep settings, so we only ignore workspace)
+.vscode/*.code-workspace
+.vscode/*.db
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.tmp
+
+# Python cache (rare but safe)
+*.pyc
+
+##############################
+# Optional extras
+##############################
+
+# Tests coverage output
+coverage/
+
+# Crash / symbolication files
+app.*.symbols
+app.*.map.json
+
+# SPM & temporary build dirs
+.swiftpm/
+.migrate_working_dir/
+
